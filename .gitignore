@@ -1,0 +1,16 @@
+.DS_Store
+Thumbs.db
+*.log
+*.tmp
+.env
+*.pem
+*.key
+*.p12
+*.pfx
+*.ovpn
+*.pcap
+*.pcapng
+__pycache__/
+.venv/
+node_modules/
+dist/
